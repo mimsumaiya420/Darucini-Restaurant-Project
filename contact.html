@@ -1,0 +1,206 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact Us</title>
+    <link rel="icon" type="image/X-icon" href="images/restaurant icon.jpeg" />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body style="background-image: url(images/green1.jpg)">
+    <header>
+      <h1>Contact Us</h1>
+      <nav>
+        <ul>
+          <li><a href="/ICT-2106 Assignment/index.html">Home</a></li>
+          <li>
+            <a href="/ICT-2106 Assignment/index.html"
+              >About <abbr title="Darucini Restaurant">DR</abbr></a
+            >
+          </li>
+
+          <li><a href="/ICT-2106 Assignment/index.html">Our Menu</a></li>
+
+          <li><a href="hours.html">Restaurant Hours</a></li>
+        </ul>
+      </nav>
+
+      <figure>
+        <img
+          src="images/fruity gelatin_ of DR.jpeg"
+          alt="Fruity gelatin"
+          title="Delicious dessert ready to eat!"
+          width="400px"
+          height="267px"
+        />
+      </figure>
+      <figcaption>Fruity gelatin desset</figcaption>
+    </header>
+    <!-- here end the header -->
+    <hr />
+    <main>
+      <section>
+        <!-- our content -->
+
+        <h2>Contact Form for Online Delivery</h2>
+
+        <legend>Send us Your Response</legend>
+        <!-- form start here -->
+        <form action="/ICT-2106 Assignment/submitform.html" class="form-color">
+          <table class="center">
+            <tr>
+              <td><label for="name">Name:</label></td>
+              <td>
+                <input
+                  type="text"
+                  name="name"
+                  id="name"
+                  placeholder="Your Name"
+                  required
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="Email">Email:</label></td>
+              <td>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="phone">Phone</label></td>
+              <td>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="Your Phone Number"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="address">Adress</label></td>
+              <td>
+                <input
+                  type="text"
+                  name="adress"
+                  id="Adress"
+                  placeholder="Your adress"
+                  required
+                />
+              </td>
+            </tr>
+            <!-- order date -->
+            <tr>
+              <td><label for="odate">Order Date</label></td>
+              <td>
+                <input
+                  type="date"
+                  name="order date"
+                  id="odate"
+                  placeholder="Order Date"
+                  required
+                />
+              </td>
+            </tr>
+            <!-- Select menu -->
+            <tr>
+              <td>Select Menu:</td>
+              <td>
+                <select name="menu" id="menu">
+                  <option value="select">---select---</option>
+                  <option value="Biriyani">Chicken Biriani</option>
+                  <option value="Kacchi">Kachhi</option>
+                  <option value="papaya juice">Papaya Juice</option>
+                  <option value="Borhani">Borhani</option>
+                  <option value="soft Drinks">Soft Drinks</option>
+                  <option value="Milk Shake">Milk Shake</option>
+                  <option value="pudding">pudding</option>
+                  <option value="pies">pies</option>
+                  <option value="Chocolate Cake">chocolate cake</option>
+                </select>
+              </td>
+            </tr>
+
+            <!-- quantity -->
+            <tr>
+              <td><label for="Number">Quantity</label></td>
+              <td>
+                <input
+                  type="text"
+                  id="Number"
+                  name="quantity"
+                  placeholder="Enter Quantity Number"
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td><label for="order type">Order type:</label></td>
+
+              <td>
+                <input
+                  type="radio"
+                  id="pickup"
+                  name="food_delivery"
+                  value="Pickup"
+                />
+                <label for="pickup">Pickup</label>
+
+                <input
+                  type="radio"
+                  id="delivery"
+                  name="food_delivery"
+                  value="Cash On Delivery"
+                />
+                <label for="delivery">Cash On Delivery</label>
+              </td>
+            </tr>
+            <br />
+
+            <tr>
+              <td><label for="message">Your Message</label></td>
+              <td>
+                <textarea
+                  name="massage"
+                  id="massage"
+                  cols="20"
+                  rows="5"
+                  placeholder="Type Your Message"
+                ></textarea>
+              </td>
+            </tr>
+          </table>
+
+          <br />
+          <br />
+          <br />
+          <input type="submit" value="Submit" />
+          <input type="reset" value="reset" />
+        </form>
+      </section>
+      <!-- new section -->
+      <section>
+        <h2>Our Location</h2>
+        <address>
+          11 Ram Babu Road,Alimun Plaza <br />
+          Noutn Bazar,Mymensingh
+          <br /><br />
+          phone: <a href="tel:+562-345-0999">562-345-0999</a>
+        </address>
+      </section>
+    </main>
+
+    <hr />
+    <footer>
+      <p>Copyright &copy; Darucini Restaurant</p>
+    </footer>
+  </body>
+</html>

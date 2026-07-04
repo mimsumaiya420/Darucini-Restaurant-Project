@@ -1,0 +1,92 @@
+
+      
+        body{
+
+          text-align: center;
+          background-repeat: no-repeat;
+          background-size: cover;
+          font-size:larger;
+          border: 2px solid wheat;
+           margin: 150px; 
+          padding: 20px;
+  }
+          
+      
+      table {
+        font-family: arial, sans-serif;
+        border-collapse: collapse;
+        width: 50%;
+        text-align: center;
+      }
+      
+      td, th {
+        border: 1px solid #dddddd;
+        text-align: left;
+        padding: 8px;
+      }
+      
+      tr:nth-child(even) {
+        background-color: #dddddd;
+      }
+
+    
+
+      h1 {
+        text-align: center;
+        color:black;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 300%;
+      }
+     
+      table{
+        text-align: center;
+      }
+
+      table.center {
+        margin-left: auto; 
+        margin-right: auto;
+       
+      }
+      .mycontainer {
+        display: flex;
+      }
+      .restaurant {
+        background-color: tomato;
+        color: white;
+        border: 2px solid black;
+        margin: 20px;
+        padding: 20px;
+      }
+      
+      div { 
+        width: 1100px;
+        height: 120px;
+        margin: 5px;
+        
+        padding: 5px;;
+        text-align: center;
+        
+      }
+      /* for link */
+      a:link {
+        color: blue;
+        
+        text-decoration: underline;
+      }
+      a:visited {
+        color:rgb(232, 22, 22);
+        
+        text-decoration: none;
+      }
+      a:hover {
+        color: red;
+        
+        text-decoration: underline;
+      }
+      a:active {
+        color: yellow;
+        
+        text-decoration: underline;
+      }
+
+    
